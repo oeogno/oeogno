@@ -13,4 +13,8 @@ git config --global user.email "oeogno.tech.Hwboeogno@163.com" 告诉git邮箱�
 
 git log 查看commit历史
 
+回滚
+	git restore git.md(文件全称) 
+	git restore . (文件夹内的全部文件)
+
 
