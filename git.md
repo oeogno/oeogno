@@ -16,5 +16,6 @@ git log 查看commit历史
 回滚
 	git restore git.md(文件全称) 
 	git restore . (文件夹内的全部文件)
-
-
+暂存区回滚
+	git restore --staged . (文件名)
+	git restore . (文件夹内的全部文件)
