@@ -2,7 +2,13 @@ git init  创建.git
 
 git status 查看当前文件有哪些文件
 
-git add
+git add 添加到暂存区里面 需要添加文件的完整名字(git.md)
 
-git commit
+git commit (git commit -m "git笔记01")
+-m是解释说明
 
+git config --global user.name "oeogno"告诉git名字
+
+git config --global user.email "oeogno.tech.Hwboeogno@163.com" 告诉git邮箱是多少
+
+git log 查看commit历史
